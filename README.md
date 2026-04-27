@@ -2,6 +2,8 @@
 
 A local-first documentation project for building a hybrid retrieval stack over Markdown-based memory or knowledge files, inspired by practical OpenClaw memory operations.
 
+English | [中文说明](./README.zh-CN.md)
+
 This project describes a practical architecture that combines:
 
 - vector retrieval over local embeddings
@@ -56,6 +58,36 @@ Hybrid retrieval fixes this by combining semantic and lexical signals instead of
 - one embedding model for the vector path
 - SQLite FTS5 for the lexical path
 - a lightweight application-side fusion layer
+
+## How to adapt this to your own assistant
+
+You do not need to use OpenClaw specifically.
+
+The ideas in this repo can be adapted to any assistant or local knowledge system that has:
+
+- a Markdown note corpus
+- a local or remote embeddings endpoint
+- one place to run rebuild scripts
+- one place to store lexical index artifacts
+
+A minimal adaptation path is:
+
+1. define your memory source globs
+2. build one vector index with file-hash reuse
+3. build one SQLite FTS5 lexical index
+4. add a small alias expansion config
+5. fuse lexical + vector retrieval with RRF
+6. add a dirty-check entrypoint and a full rebuild + verify entrypoint
+
+## Roadmap
+
+- [x] architecture, indexing, querying, migration, operations docs
+- [x] example alias expansion config
+- [x] public, path-scrubbed documentation layout
+- [ ] reference implementation skeleton
+- [ ] sample verification script templates
+- [ ] optional section-level lexical indexing notes
+- [ ] optional ANN / vector-db scaling notes
 
 ## License
 
