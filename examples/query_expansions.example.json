@@ -1,0 +1,29 @@
+{
+  "aliases": [
+    {
+      "label": "example project cluster",
+      "keys": [
+        "database project",
+        "ai database project",
+        "project-x"
+      ],
+      "expand": [
+        "project-x",
+        "database metadata snapshot",
+        "scheduler",
+        "wallet auth"
+      ]
+    }
+  ],
+  "doc_aliases": {
+    "MEMORY.md": [
+      "database project",
+      "ai database project",
+      "project-x"
+    ],
+    "memory/2026-04-21.md": [
+      "project-x",
+      "database project"
+    ]
+  }
+}
