@@ -41,6 +41,7 @@ Hybrid retrieval 的价值就在这里：
 - `docs/querying.md` — 查询与排序
 - `docs/migration.md` — 迁移部署
 - `docs/operations.md` — 运维与回归
+- `docs/reference-implementation.md` — 最小实现骨架
 - `docs/faq.md` — 常见问题
 - `examples/query_expansions.example.json` — alias 配置示例
 
@@ -61,7 +62,8 @@ Hybrid retrieval 的价值就在这里：
 3. `docs/indexing.md`
 4. `docs/querying.md`
 5. `docs/operations.md`
-6. `docs/migration.md`
+6. `docs/reference-implementation.md`
+7. `docs/migration.md`
 
 ## 许可证
 

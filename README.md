@@ -40,6 +40,7 @@ Hybrid retrieval fixes this by combining semantic and lexical signals instead of
 - `docs/querying.md` — hybrid querying, alias expansion, RRF, reranking
 - `docs/migration.md` — how to migrate the stack to a new machine
 - `docs/operations.md` — rebuild, dirty-check, verification, maintenance
+- `docs/reference-implementation.md` — minimal implementation skeleton
 - `docs/faq.md` — practical questions and trade-offs
 - `examples/query_expansions.example.json` — example alias expansion config
 
@@ -58,6 +59,24 @@ Hybrid retrieval fixes this by combining semantic and lexical signals instead of
 - one embedding model for the vector path
 - SQLite FTS5 for the lexical path
 - a lightweight application-side fusion layer
+
+## Architecture at a glance
+
+```mermaid
+flowchart TD
+    A[Markdown memory sources] --> B[Vector index builder]
+    A --> C[Lexical index builder]
+    A --> D[Alias expansion config]
+    B --> E[Vector index]
+    C --> F[SQLite FTS5 index]
+    D --> G[Query normalization + alias expansion]
+    E --> H[Hybrid query layer]
+    F --> H
+    G --> H
+    H --> I[RRF fusion]
+    I --> J[Evidence-first reranking]
+    J --> K[Top results + verification]
+```
 
 ## How to adapt this to your own assistant
 
