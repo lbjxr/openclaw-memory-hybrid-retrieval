@@ -62,6 +62,8 @@ Hybrid retrieval fixes this by combining semantic and lexical signals instead of
 
 ## Architecture at a glance
 
+![Architecture diagram](./docs/architecture.svg)
+
 ```mermaid
 flowchart TD
     A[Markdown memory sources] --> B[Vector index builder]

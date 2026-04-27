@@ -53,6 +53,11 @@ Hybrid retrieval 的价值就在这里：
 4. rebuild / verify / dirty-check 必须是显式入口。
 5. 尽量保持 local-first，避免无必要的重量级外部依赖。
 
+## 架构图
+
+- SVG 静态图：`docs/architecture.svg`
+- Mermaid 版本：见英文 `README.md`
+
 ## 推荐入口
 
 如果你第一次看，建议按这个顺序读：

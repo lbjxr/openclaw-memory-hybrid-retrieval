@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+  <defs>
+    <style>
+      .title { font: 700 30px Arial, sans-serif; fill: #111827; }
+      .label { font: 600 18px Arial, sans-serif; fill: #111827; }
+      .text { font: 15px Arial, sans-serif; fill: #374151; }
+      .box { fill: #ffffff; stroke: #2563eb; stroke-width: 2; rx: 16; ry: 16; }
+      .soft { fill: #eff6ff; stroke: #60a5fa; stroke-width: 2; rx: 16; ry: 16; }
+      .accent { fill: #ecfeff; stroke: #0891b2; stroke-width: 2; rx: 16; ry: 16; }
+      .good { fill: #f0fdf4; stroke: #16a34a; stroke-width: 2; rx: 16; ry: 16; }
+      .arrow { stroke: #475569; stroke-width: 2.5; fill: none; marker-end: url(#arrowhead); }
+    </style>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#475569" />
+    </marker>
+  </defs>
+
+  <text x="50" y="50" class="title">OpenClaw Memory Hybrid Retrieval</text>
+  <text x="50" y="82" class="text">A local-first hybrid retrieval flow for Markdown memory systems</text>
+
+  <rect x="60" y="130" width="270" height="170" class="box" />
+  <text x="85" y="165" class="label">1. Memory Sources</text>
+  <text x="85" y="200" class="text">- long-term memory file</text>
+  <text x="85" y="225" class="text">- daily notes</text>
+  <text x="85" y="250" class="text">- weekly summaries</text>
+  <text x="85" y="275" class="text">- session notes / topic notes</text>
+
+  <rect x="420" y="110" width="300" height="160" class="soft" />
+  <text x="445" y="145" class="label">2A. Vector Index Builder</text>
+  <text x="445" y="180" class="text">- file-hash reuse</text>
+  <text x="445" y="205" class="text">- chunk-level embedding reuse</text>
+  <text x="445" y="230" class="text">- local embeddings endpoint</text>
+
+  <rect x="420" y="310" width="300" height="160" class="soft" />
+  <text x="445" y="345" class="label">2B. Lexical Index Builder</text>
+  <text x="445" y="380" class="text">- SQLite FTS5</text>
+  <text x="445" y="405" class="text">- path / title / headings / content</text>
+  <text x="445" y="430" class="text">- alias fields + meta state</text>
+
+  <rect x="420" y="510" width="300" height="140" class="accent" />
+  <text x="445" y="545" class="label">2C. Alias Expansion Config</text>
+  <text x="445" y="580" class="text">- canonical project names</text>
+  <text x="445" y="605" class="text">- colloquial names / shorthand</text>
+
+  <rect x="820" y="110" width="300" height="110" class="box" />
+  <text x="845" y="145" class="label">3A. Vector Index</text>
+  <text x="845" y="180" class="text">JSONL + manifest</text>
+
+  <rect x="820" y="270" width="300" height="110" class="box" />
+  <text x="845" y="305" class="label">3B. Lexical Index</text>
+  <text x="845" y="340" class="text">SQLite FTS5 database</text>
+
+  <rect x="820" y="430" width="300" height="120" class="accent" />
+  <text x="845" y="465" class="label">4. Hybrid Query Layer</text>
+  <text x="845" y="500" class="text">normalize → expand → lexical + vector</text>
+  <text x="845" y="525" class="text">RRF fusion + evidence-first rerank</text>
+
+  <rect x="820" y="600" width="300" height="110" class="good" />
+  <text x="845" y="635" class="label">5. Results + Verification</text>
+  <text x="845" y="670" class="text">top results, snippets, regression checks</text>
+
+  <path d="M330 215 C360 215, 380 180, 420 180" class="arrow" />
+  <path d="M330 215 C360 215, 380 390, 420 390" class="arrow" />
+  <path d="M330 215 C360 215, 380 580, 420 580" class="arrow" />
+
+  <path d="M720 190 C760 190, 770 165, 820 165" class="arrow" />
+  <path d="M720 390 C760 390, 770 325, 820 325" class="arrow" />
+  <path d="M720 580 C760 580, 770 490, 820 490" class="arrow" />
+
+  <path d="M970 220 C970 240, 970 245, 970 270" class="arrow" />
+  <path d="M970 380 C970 400, 970 405, 970 430" class="arrow" />
+  <path d="M970 550 C970 570, 970 575, 970 600" class="arrow" />
+</svg>
