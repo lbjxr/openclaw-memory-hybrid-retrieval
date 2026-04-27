@@ -35,6 +35,7 @@ Hybrid retrieval 的价值就在这里：
 ## 文档结构
 
 - `README.md` — 英文总览
+- `docs/overview.zh-CN.md` — 中文总览 / 阅读导航
 - `docs/architecture.md` — 架构分层
 - `docs/indexing.md` — 索引构建
 - `docs/querying.md` — 查询与排序
@@ -55,11 +56,12 @@ Hybrid retrieval 的价值就在这里：
 
 如果你第一次看，建议按这个顺序读：
 
-1. `docs/architecture.md`
-2. `docs/indexing.md`
-3. `docs/querying.md`
-4. `docs/operations.md`
-5. `docs/migration.md`
+1. `docs/overview.zh-CN.md`
+2. `docs/architecture.md`
+3. `docs/indexing.md`
+4. `docs/querying.md`
+5. `docs/operations.md`
+6. `docs/migration.md`
 
 ## 许可证
 

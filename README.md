@@ -2,7 +2,7 @@
 
 A local-first documentation project for building a hybrid retrieval stack over Markdown-based memory or knowledge files, inspired by practical OpenClaw memory operations.
 
-English | [中文说明](./README.zh-CN.md)
+English | [中文说明](./README.zh-CN.md) | [中文总览](./docs/overview.zh-CN.md)
 
 This project describes a practical architecture that combines:
 
